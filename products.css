@@ -1,0 +1,484 @@
+body {
+    background:image-set("logo.png");
+    color: white;
+    margin: 0;
+    font-family: Arial;
+}
+
+.til {
+    color: white;
+    text-align:left;
+    margin-top: 100%;
+}
+
+.navbar {
+    background:#111;
+    padding: 10px;
+    color: white;
+    height: 35px;
+}
+
+ 
+nav {
+    color: rgb(255, 255, 255);
+    text-align: center;
+    gap: 15px;
+    display:flex;
+    justify-content:flex-end;
+    border: 1px solid aquamarine,rgb(0, 197, 247) ;
+    margin: 5px 5px;
+
+}
+nav:hover{
+    transition: 1.1s;
+    box-shadow: 0 20px 50px rgb(255, 0, 0);
+}
+.bar:hover {
+    transition: 0.3s;
+     
+    border-radius: 25px;
+    color: rgb(255, 0, 0);
+    box-shadow: 0 20px 50px rgb(0, 0, 0);
+    padding: 3px 2px;
+    
+}
+
+a{
+    text-decoration:none;
+    color: rgb(255, 255, 255);
+    transition: 2s;
+}
+
+.sec {
+    text-align: center;
+    padding: 40px 60px;
+    background:linear-gradient(135deg,#035f94, rgb(204, 5, 5))   ;
+    height: 200px;
+    margin: 0px 0px;
+}
+
+.sec .h1 {
+    font-size: 40px;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 50px;
+}
+
+.card {
+    background: black;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+    width: 200px;
+    
+}
+.card:hover {
+    box-shadow: 0px 10px 70px red;
+    transform: translateY(-8px),scale(1.03); 
+    border: 1px solid red;
+    transition: 0.7s;
+}
+h4 {
+    color: greenyellow;
+     
+}
+.pric {
+    display: inline-flex;
+    margin: -20px 0px;
+}
+
+h2 {
+    color: white;
+}
+h3 {
+    color: white;
+}
+
+.a {
+    background: rgb(255, 255, 255);
+    border-radius: 5px;
+}
+button {
+    margin-top: 10px;
+    border: none;
+    cursor: pointer;
+     
+}
+.adr {
+     background: rgb(255, 255, 255);
+    border-radius: 5px;
+    
+}
+.addr {
+    color: black;
+}
+
+.a:hover {
+    
+    transition: 0.6s;
+    background: rgb(112, 0, 0);
+}
+.adr:hover {
+  
+    transition: 0.6s;
+    background: rgb(112, 0, 0);
+     
+    
+}
+
+.caption{
+    background: red;
+    color: white;
+    padding: 0px 10px;
+    margin: 10px 40px;
+    border-radius: 25px;
+     
+}
+.time {
+    color: greenyellow;
+}
+
+footer {
+    position: relative;
+    left: 0;
+    bottom: 0;
+    background: none;
+    color: white;
+    text-align: center;
+    padding: 15px 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 15px;
+    margin-top: 200px;
+}
+
+/* حاوية الثلج */
+.snow-container {
+    position: absolute;
+    top: 300px; /* يبدأ خلف البطاقات */
+    left: 0;
+    width: 100%;
+    height: 500px;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+
+
+
+.prs {
+    background-color: black;
+    color: white;
+    border-radius: 7px;
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.prs:hover {
+    transition: 0.5s;
+    box-shadow: 0 10px 10px rgb(49, 0, 65);
+    transform: scale(1.1) translateY(-3px);
+    border: 1px solid white;
+}
+
+
+
+
+/* كل حبة ثلج */
+.snow {
+    position: absolute;
+    top: -2px;
+    width: 6px;
+    height: 6px;
+    background: white;
+    border-radius: 50%;
+    box-shadow: 0 0 8px white;
+    animation: snowfall linear infinite;
+}
+
+/* أماكن مختلفة */
+.snow:nth-child(1) { left: 10%; animation-duration: 6s; }
+.snow:nth-child(2) { left: 20%; animation-duration: 8s; }
+.snow:nth-child(3) { left: 35%; animation-duration: 7s; }
+.snow:nth-child(4) { left: 50%; animation-duration: 5s; }
+.snow:nth-child(5) { left: 65%; animation-duration: 9s; }
+.snow:nth-child(6) { left: 75%; animation-duration: 6s; }
+.snow:nth-child(7) { left: 85%; animation-duration: 7s; }
+.snow:nth-child(8) { left: 95%; animation-duration: 8s; }
+
+/* حركة السقوط */
+@keyframes snowfall {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(500px);
+        opacity: 0;
+    }
+}
+ 
+
+.menu-icon {
+    display: none;
+    font-size: 30px;
+    color: white;
+    background: #111;
+    border: 1px solid #00d9ff;
+    border-radius: 10px;
+    padding: 8px 14px;
+    cursor: pointer;
+    width: fit-content;
+    box-shadow: 0 0 10px rgba(0, 217, 255, 0.4);
+    transition: 0.3s;
+}
+
+.menu-icon:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.8);
+}
+
+/* تصميم الهاتف */
+@media (max-width: 768px) {
+
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    /* النافبار */
+    .navbar {
+        padding: 15px;
+        text-align: center;
+        height: 50px;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        background: #111;
+        padding: 15px;
+        border-radius: 10px;
+        margin-top: 10px;
+    }
+
+    nav.show {
+        display: inline-block;
+        margin-top: -50px ;
+    }
+     
+    .menu-icon {
+        display: block;
+        margin-left: auto;
+        margin-right: 10px;
+        padding: 0px 5px;
+        margin-top: -10px;
+    }
+    .bar {
+        font-size: 16px;
+        padding: 8px 12px;
+    }
+
+    /* القسم الرئيسي */
+    .sec {
+        padding: 40px 20px;
+        text-align: center;
+    }
+
+    .sec h1 {
+        font-size: 28px;
+    }
+
+    .ttl {
+        font-size: 16px;
+    }
+
+    .btn,
+    .prs {
+        width: 90%;
+        max-width: 300px;
+        padding: 12px;
+        font-size: 16px;
+        margin-top: 10px;
+    }
+
+    /* المنتجات */
+    .products {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .card {
+        width: 90%;
+        max-width: 330px;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .card h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+
+    .caption,
+    .time {
+        font-size: 15px;
+        text-align: center;
+    }
+
+    .pric {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .a,
+    .adr {
+        width: 100%;
+        padding: 12px;
+        margin-top: 10px;
+    }
+
+    .addr {
+        display: block;
+        width: 100%;
+        text-decoration: none;
+    }
+
+    footer {
+        font-size: 14px;
+        text-align: center;
+        padding: 15px;
+        
+    }
+}
+
+/* تصميم الهاتف */
+@media (max-width: 768px) {
+
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    /* الهيدر */
+    .navbar {
+        padding: 10px;
+    }
+
+    .menu-icon {
+        display: block;
+        margin-right: 10px;
+        font-size: 28px;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        background: #111;
+        padding: 15px;
+        border-radius: 10px;
+        margin-top: 10px;
+        gap: 20px;
+    }
+
+    nav.show {
+        display: inline-block;
+        margin-top: -50px ;
+    }
+
+    .bar {
+        padding: 10px;
+        text-align: right;
+        font-size: 16px;
+    }
+
+    /* عنوان القسم */
+    .sec {
+        padding: 20px 10px;
+        text-align: center;
+    }
+
+    .sec h1 {
+        font-size: 26px;
+    }
+
+    .prs {
+        width: 90%;
+        max-width: 280px;
+        padding: 12px;
+        font-size: 16px;
+        border-radius: 10px;
+    }
+
+    /* المنتجات */
+    .products {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .card {
+        width: 100% !important;
+    max-width: 320px;
+        padding: 15px;
+        box-sizing: border-box;
+        margin: auto;
+    }
+
+    .card h2 {
+        font-size: 22px;
+        text-align: center;
+    }
+    .back {
+        background:image-set("back.jpg");
+        display: inline-flex;
+        gap: 15px;
+        padding: 45px 25px;
+        border-radius: 15px;
+        
+}
+    .caption,
+    .time {
+        font-size: 15px;
+        text-align: center;
+    }
+
+    .pric {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+        flex-wrap: wrap;
+    }
+
+    .a,
+    .adr {
+        width: 100%;
+        padding: 12px;
+        margin-top: 10px;
+        font-size: 16px;
+    }
+
+    .addr {
+        display: block;
+        text-decoration: none;
+        width: 100%;
+    }
+
+    footer {
+        font-size: 14px;
+        padding: 15px;
+        text-align: center;
+    }
+}
